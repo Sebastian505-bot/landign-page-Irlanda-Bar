@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Irlanda Bar - Menú</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: url("background\ 2.png") no-repeat center center fixed;
+      background-size: cover;
+      color: #ffffff;
+    }
+
+    header {
+      background: url("ChatGPT cartel.png") no-repeat center center;
+      background-size: contain;
+      text-align: center;
+      padding: 4rem 2rem;
+      min-height: 400px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin-top: -30px;
+      box-shadow: 0 25px 30px rgba(0, 0, 0, 1);
+      z-index: 10;
+      position: relative;
+    }
+
+    section {
+      padding: 2rem;
+    }
+
+    h3 {
+      color: #4CAF50;
+      border-bottom: 1px solid #4CAF50;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .carousel {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .item-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 250px;
+    }
+
+    .item {
+      background-color: #0f1711;
+      border-radius: 10px;
+      padding: 1rem;
+      width: 100%;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .item:hover {
+      transform: scale(1.05);
+    }
+
+    .item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product-name {
+      margin-top: 0.5rem;
+      color: #4CAF50;
+      font-size: 1rem;
+      text-align: center;
+      text-shadow: 0 0 6px rgba(76, 175, 80, 0.6);
+      font-weight: bold;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: rgba(28, 45, 33, 0.9);
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar a {
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      background-color: #1c2d21;
+      padding: 0.5rem 1rem;
+      margin: 0.3rem;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.5);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .navbar a:hover {
+      color: #ffffff;
+      background-color: #388E3C;
+      transform: translateY(-3px);
+    }
+
+    .scroll-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background-color: #4CAF50;
+      color: white;
+      font-size: 1.5rem;
+      text-align: center;
+      padding: 0.5rem 0.8rem;
+      border-radius: 50%;
+      text-decoration: none;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      transition: background 0.3s, transform 0.3s;
+      z-index: 200;
+    }
+
+    .scroll-top:hover {
+      background-color: #388E3C;
+      transform: scale(1.2);
+    }
+
+    @media screen and (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="top"></header>
+  <nav class="navbar">
+    <a href="#platillos">Platillos</a>
+    <a href="#bebidas">Bebidas</a>
+    <a href="#postres">Postres</a>
+  </nav>
+
+  <section>
+    <section id="platillos"></section>
+    <h3>Platillos</h3>
+    <div class="carousel">
+      <div class="item-container">
+        <div class="item"><img src="fish-and-chips-1708618610.jpg" alt=""/></div>
+        <p class="product-name">Fish and Chips</p>
+      </div>
+      <div class="item-container">
+        <div class="item"><img src="4x3-GOLDMAN_ALR0323_InSeason_Soup_1645-ea6d03eae39f46a5b31c56adc7f3043e.jpg" alt="Irish Stew"/></div>
+        <p class="product-name">Irish Stew</p>
+      </div>
+      <div class="item-container">
+        <div class="item"><img src="Boxty-5.jpg" alt="Boxty"/></div>
+        <p class="product-name">Boxty</p>
+      </div>
+      <div class="item-container">
+        <div class="item"><img src="pie-2897882_1280.jpg" alt="Cottage Pie"/></div>
+        <p class="product-name">Cottage Pie</p>
+      </div>
+      <div class="item-container">
+        <div class="item"><img src="lamb-baked-2157247_1280.jpg" alt="Lamb Shank"/></div>
+        <p class="product-name">Lamb Shank</p>
+      </div>
+    </div>
+    </section>
+  </section>
+
+  <section>
+    <section id="bebidas">
+    <h3>Bebidas</h3>
+    <div class="carousel">
+      <div class="item-container"><div class="item"><img src="ireland-531137_1280.jpg" alt="Guinness"/></div><p class="product-name">Guinness</p></div>
+      <div class="item-container"><div class="item"><img src="whiskey-4839784_1280.jpg" alt="Irish Whiskey"/></div><p class="product-name">Irish Whiskey</p></div>
+      <div class="item-container"><div class="item"><img src="baileys-cheesecake-1.jpg" alt="Baileys"/></div><p class="product-name">Baileys</p></div>
+      <div class="item-container"><div class="item"><img src="coffe-4807889_1280.jpg" alt="Irish Coffee"/></div><p class="product-name">Irish Coffee</p></div>
+      <div class="item-container"><div class="item"><img src="cider.jpg" alt="Cider"/></div><p class="product-name">Cider</p></div>
+      <div class="item-container"><div class="item"><img src="jameson mule.jpg" alt="Jameson Mule"/></div><p class="product-name">Jameson Mule</p></div>
+      <div class="item-container"><div class="item"><img src="stout beer (2).jpg" alt="Stout Beer"/></div><p class="product-name">Stout Beer</p></div>
+      <div class="item-container"><div class="item"><img src="irish ale.jpg" alt="Irish Ale"/></div><p class="product-name">Irish Ale</p></div>
+      <div class="item-container"><div class="item"><img src="craft beer.jpg" alt="Craft Beer"/></div><p class="product-name">Craft Beer</p></div>
+    </div>
+    </section>
+  </section>
+
+  <section>
+    <section id="postres">
+    <h3>Postres</h3>
+    <div class="carousel">
+      <div class="item-container"><div class="item"><img src="bread-pudding.jpg" alt="Bread Pudding"/></div><p class="product-name">Bread Pudding</p></div>
+      <div class="item-container"><div class="item"><img src="baileys cheescake.jpg" alt="Baileys Cheesecake"/></div><p class="product-name">Baileys Cheesecake</p></div>
+      <div class="item-container"><div class="item"><img src="irish cream brownies.jpg" alt="Irish Cream Brownies"/></div><p class="product-name">Irish Cream Brownies</p></div>
+      <div class="item-container"><div class="item"><img src="Van-Leeuwen-aguinnes ice cream.jpg" alt="Guinness Ice Cream"/></div><p class="product-name">Guinness Ice Cream</p></div>
+      <div class="item-container"><div class="item"><img src="scones.jpg" alt="Scones"/></div><p class="product-name">Scones</p></div>
+      <div class="item-container"><div class="item"><img src="Irish-Cream-Tiramisu.jpg" alt="Irish Coffee Tiramisu"/></div><p class="product-name">Irish Coffee Tiramisu</p></div>
+      <div class="item-container"><div class="item"><img src="irish whiskey truffles.jpg" alt="Irish Whiskey Truffles"/></div><p class="product-name">Irish Whiskey Truffles</p></div>
+    </div>
+    </section>
+  </section>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $('.carousel').slick({
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 3000,
+        dots: false,
+        arrows: true,
+        responsive: [
+          {
+            breakpoint: 768,
+            settings: { slidesToShow: 1 }
+          },
+          {
+            breakpoint: 1024,
+            settings: { slidesToShow: 2 }
+          }
+        ]
+      });
+    });
+  </script>
+ <!-- Botón para reservar por WhatsApp -->
+<a href="https://wa.me/5491123456789?text=Hola%2C%20quiero%20hacer%20una%20reserva%20en%20Irlanda%20Bar." 
+   target="_blank" 
+   style="position: fixed; bottom: 80px; right: 20px; background-color: #25D366; color: white; padding: 12px 20px; border-radius: 50px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 12px rgba(0,0,0,0.3); z-index: 999;">
+  📲 Reservar por WhatsApp
+</a>
+
+
+<!-- FORMULARIO DE RESERVA -->
+<section style="background-color: rgba(0,0,0,0.7); padding: 2rem; margin-top: 3rem; border-radius: 15px;">
+  <h3>Reservar una mesa</h3>
+  <form id="reservaForm" onsubmit="enviarReserva(event)" style="display: flex; flex-direction: column; gap: 1rem; max-width: 500px; margin: auto;">
+    <input type="text" id="nombre" placeholder="Tu nombre" required style="padding: 0.5rem; border-radius: 5px; border: none;">
+    <input type="date" id="fecha" required style="padding: 0.5rem; border-radius: 5px; border: none;">
+    <input type="time" id="hora" required style="padding: 0.5rem; border-radius: 5px; border: none;">
+    <input type="number" id="personas" placeholder="Cantidad de personas" required style="padding: 0.5rem; border-radius: 5px; border: none;">
+    <input type="tel" id="contacto" placeholder="Tu teléfono" required style="padding: 0.5rem; border-radius: 5px; border: none;">
+    <button type="submit" style="padding: 0.8rem; background-color: #4CAF50; color: white; border: none; border-radius: 5px; font-weight: bold;">Reservar vía WhatsApp</button>
+  </form>
+</section>
+
+<script>
+  function enviarReserva(event) {
+    event.preventDefault();
+
+    const nombre = document.getElementById('nombre').value;
+    const fecha = document.getElementById('fecha').value;
+    const hora = document.getElementById('hora').value;
+    const personas = document.getElementById('personas').value;
+    const contacto = document.getElementById('contacto').value;
+
+    const mensaje = `Hola, quiero hacer una reserva en Irlanda Bar.%0A%0A` +
+                    `👤 Nombre: ${nombre}%0A📅 Fecha: ${fecha}%0A⏰ Hora: ${hora}%0A👥 Personas: ${personas}%0A📞 Contacto: ${contacto}`;
+
+    // Reemplazá este número con el del bar
+    const numero = "5493873347468"; 
+
+    const url = `https://wa.me/${numero}?text=${mensaje}`;
+    window.open(url, '_blank');
+  }
+</script>
+<a href="#top" class="scroll-top">↑</a>
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const links = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    links.classList.toggle('show');
+  });
+   <a href="#top" class="scroll-top">&#8679;</a>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $('.carousel').slick({
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 3000,
+        dots: false,
+        arrows: true,
+        responsive: [
+          {
+            breakpoint: 768,
+            settings: { slidesToShow: 1 }
+          },
+          {
+            breakpoint: 1024,
+            settings: { slidesToShow: 2 }
+          }
+        ]
+      });
+    });
+  </script>
+</body>
+</html>
+</script>
+</body>
+</html>
